@@ -1,13 +1,38 @@
 {
+  "0420279ed952bbf0fb78b916e593f0e4f44aadefa9678624d82d93b2cced1ab4": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "OpenAI Lags Behind Anthropic as Calls Grow to Replace CEO Sam Altman",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG13c1U0RGptNG12bFc5bHhEWmRvNFdzaEhUSWdXeUFQNndiaFFYWlBHdXhSSzhGWlJPU3YwN3l3dGZCT2d0UUQ5VFJJSkF5U2hVaHhESHJScmQzcUFKUE05dnJDVkFNbXdEVmVuT3lzbjh2TDJuU3lZTklzV0RDZVVmUk5xWlpx?oc=5"
+  },
   "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Mistral AI discloses breach, asks users to rotate credentials",
     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
   },
+  "29c37ee468876a3a8ced320866d9e7b39437cf519581c159571ca06839c625b2": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT2J3WG16VGlrSnJXZVZDSmtFSGdIbHBwVVNWZ3pYTVR4LU1FSHZuX2dEYWRKMzNIeUc0TGtSRUFya0VXMWNPeE1BV0tOUzB5RUI2QVhJWE9qVTlUME9zVGtFRHBDMmNzUVhENm9KTGpnV2duWmkzREM3MGYxMkx1b3YwWjlzV0t3cVBndTVwckFCSkp3WU5naUoxU0RZa3VoZkJxTWp4czJ2Nm9RTnA4MmI0dFE0NU52MFdsMVRyOXlXMzEtY3d4X2ZrRDV5aW9HNUYybUlpTTAtZHJmRmc?oc=5"
+  },
+  "2e3587f8971567adad587c043eaaf8ce17a4fb7d683a0badc9e4a4c6b8ada71d": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Quoting Amos Wenger",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
+  },
+  "2fc1a6e519fa534165cca9bfbc701c5aca77eebdc47d370fe0994db7b2089631": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest"
+  },
   "30ce7279e661320e1f8c5aaf62208ce98f1000b50735c9d15860f4937788f446": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Anthropic faces criticism over hidden data collection in Claude apps",
     "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
+  },
+  "315949e460b87be8b9b0a8233fcf4654492e1f24f0e3be362c581ad56907c0b8": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5"
   },
   "3209a4065b3b7efc886dc9ae572110ca002cf91d5a20475fd41870bad6199720": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -29,6 +54,16 @@
     "title": "AI hasn’t shifted U.S. unemployment or pay yet, Anthropic finds",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zOUVvM2E1ZW9CVUZ1cTJ4cDdpT3lQUU1qd1lwdmx3TzVvYWdYd2dxcWg1NTVMdmFwbTFkNmppa01CUHhhLXV4ZkZfUERsckJJMVVya2pEbUJOaDVrYl9kcHdYNGh5aWU1UFNJaDZBVmZMRndfMy1Jc1RTMVo?oc=5"
   },
+  "54222224887de4a7059a50777a15a58011c388c4911feb7e84cbfc3007e18ee9": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it"
+  },
+  "58a903381d7738227b470417ee92b6262b881eb8d4440ed5f5a9e5d6bec89daf": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo"
+  },
   "5e983ce21c6d0b6c4b8f1c875521a17aecd0a8d292f99a10ec6f460fa076c113": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
@@ -44,10 +79,30 @@
     "title": "Anthropic Faces Backlash Over Engineer's Claim That AI Should Be Allowed to Kill",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWVzdmhXdVF4RHlSWkxWWnlCRlFyUGJMVmxFQ2FzaFQzelpvd3lXbmVjVW5oYW9BYXFkRVBEVXYzdk1kTEhkcS1NZXRBY0lTNW43cWt1WXFMOVdDZU5CdTA0d3JCM3JIc0FtYm5CQy1ZTTJxUE1JQWpESUREeW14VGNxY0Q0MGJE?oc=5"
   },
+  "7576effde48e39524747f9242ef4ac293fcd61b90f237c85aae9a25331ced016": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Jarvis",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis"
+  },
   "7d8995f5808e4cfb19c2236de4d5e0f9d3d1e26e783d6c0e76614d319cb23d32": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
     "url": "https://latent.space/p/ainews-declaude"
+  },
+  "827992bcf09bd7fb857940b2eb84a738ee46b52d112c586f36d00ad3dd671509": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai"
+  },
+  "830fc4ec96a22b1049673bb535f4edec8a4e4b661f0ab84148fef5324d4fc0cc": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "url": "https://www.qbitai.com/2026/12/520025.html"
+  },
+  "831e80d843ca0ab8904a1a2ce5bd5bb9eeed5e6a67b9a5769882d265679190b9": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Anthropic ends zero data retention for Opus 5.6, drawing customer backlash",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU4wdG5YZjhqc254UFB2YjF6MXlyZldGWjBRNzVPdTViVDNxbjFuSEZ0MnlpTG9rdDVKdGtJQ1ZlcjhUdjRKSTJlbGtKZHhjQmdSMDR5SGZVUm4wTnQ1dzVMZUNHMmpCVUxsT0FvQ1Zvd2hqY0pYcHliVUI2c2VZbzRWTHVBN1h0QWdocFBiYXRNLUZuTnpKZ0pSYTdWU09DaWhPUldZdHdSQVU?oc=5"
   },
   "84b6f2b89a33e31dcf1773b44508f1580b5461576920d8228ee987de25f73669": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -63,6 +118,11 @@
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Options Scan | Intel Volume Rises 55.3% as Anthropic Activity Halves",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1Z1VGgwc0NfVk1rdHRWc0xoMkktLVZ5RkhhQlduT05OamlKb21PX2NfM0RaTnVkQ01RVzh6eDR0T3ViUi1yX21ENDltc0NDX0hGeGk5bTJVM3Z6QVRTbk8yd1k3SVk1Q1RTUFRxLVUzUldlZi04MTQxcmhYY0d4cFZ3a2pIOXNVeHZMNUNPemhJMlluY0M4VUxZUV9qbDg0bkhJdlctSFFrWlhERnoxTW9n?oc=5"
+  },
+  "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
   },
   "8c174794bf5357b13bc88f98abb76896cc369f77c90d18358643797c569faa9b": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -84,14 +144,49 @@
     "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
     "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science"
   },
+  "add296f6a2ea8b11667e4e1b68764dca731943dc6ddd069eafe10ff862b7629d": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Anthropic's Data Policy Reversal Sets Off Enterprise Trust Alarm; OpenAI Seizes the Opening with Encryption Offering to Poach Customers",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0MWY0aU5QOEVHT2xhd096eXdzNnZ5dVpPTTRoamhBNXpfUnRrLURqZlN1czhmRlU5X1o0cFBqRC1GbDN0RlJwcm9nQjNNOFlUNnBhaTVzcks0bFBqN0Q5RXFOVkYtUkdlczNnckVzYnJSWDlPdFE?oc=5"
+  },
+  "b16597537cfa06f1c2472eacccbf48c926eed2eb0e3380bcb8c32806d42f15fb": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser"
+  },
   "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Every \"rogue AI\" incident was prompted to go rogue",
     "url": "https://emeraldbook.org/news/dec-2526-2"
   },
+  "b43fb694a8894f0715bc7801bd2ab133a0ed73babbeb45655a494b552b01ca29": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Datasette video advent calendar retrospective",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
+  },
+  "c0b4cdbb98a7b35454c8cabcc49d3668d24e1c9f29a4b8e8004bd841731843cf": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Hacker steals code from two of Google's Gemini AI models",
+    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
+  },
+  "de9f28938fb62912c6c71a8b6e2eea619eba5504165e936b1a40219a3f127ef3": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDlORDhUNFlkQ0tpWG5QSTdHcFJOLTlFMlJnUEs5QkxLR2pnWVVxQmo4QXcyakFkZF9pTVowdExhLW9jQndVc1J3d1pES1RNVGxzdWozOW03U1lfWDdsdTB4RDJheTVXbU5CWHJBeGExWTdGbVRIZkN1bGxSMURtbDhDZG9QQ2g4ODNCX2tjTS13OWVCZTRVNUE4cnBSdjhRTG9FY1ZkcmZKQQ?oc=5"
+  },
+  "e947f1e23fb975f6865dead59f49caf8c5f4f6ffd4dc74ad49cd1efeeaac48ef": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "Amazon's Health AI points out potential security flaws in its own code",
+    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code"
+  },
   "ebb8d22bd293c902bf88868134bedc0a7cfd74601689f8b5060ba470f276c004": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "SomebodyGPT – Humans Replace AI",
     "url": "https://somebodygpt.com"
+  },
+  "ec7ba34467225292d5006ed82f435c0d304bac13ae61df0a8276502b53c8f0af": {
+    "first_seen": "2026-12-30T06:33:43.154281+00:00",
+    "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+    "url": "https://latent.space/p/dailygram"
   }
 }
