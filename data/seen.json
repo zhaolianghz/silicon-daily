@@ -4,6 +4,16 @@
     "title": "OpenAI Lags Behind Anthropic as Calls Grow to Replace CEO Sam Altman",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG13c1U0RGptNG12bFc5bHhEWmRvNFdzaEhUSWdXeUFQNndiaFFYWlBHdXhSSzhGWlJPU3YwN3l3dGZCT2d0UUQ5VFJJSkF5U2hVaHhESHJScmQzcUFKUE05dnJDVkFNbXdEVmVuT3lzbjh2TDJuU3lZTklzV0RDZVVmUk5xWlpx?oc=5"
   },
+  "072f81161dfbfe859b925ecf216b1af335ac8599621872ca42a335b226304965": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers"
+  },
+  "0e93454cb2159b50d474cf459310f1ced9f4a6e9c64279e91252932362c09d0b": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Nobody asked for this AI future",
+    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+  },
   "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -44,10 +54,25 @@
     "title": "Users could be liable for what AI agents do, even when they have little control over them",
     "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them"
   },
+  "450bb3bb174412c00cac9bf72990a67e5f2092bf33bcf880bd8e976b85d3902c": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6"
+  },
+  "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+  },
   "4bede23b0ac7eb0c49207efb4b264664be661f099bca04a315f789a06427e031": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
     "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows"
+  },
+  "517a4e2661a8ffee428159d2e4d39faf09091255826bc5f267e94f60b8a7ebec": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "AI Security — Anthropic and Google Target of Cyberattacks",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rNGpDaHBFS0NfZDU2eVo1WEFoQnJ5dVF0V0VxaVFYQVFlTmFRa0toOUZDMkhPR3NyaGotcGxpbE8wMU84Y1BhcEthSHQ2Uy1yd09HeVpZN1RHMEdMZXQwcHYyZXczR09uUnhwSnlyZ0MtbHFCY0JR?oc=5"
   },
   "53cd65452f04119910b16aea6b8286e3d695ea3b302ee335409a726fb6e41ce1": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -59,10 +84,20 @@
     "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it"
   },
+  "5633fc2868cba1cba9815842b58acd6b78f8e04e0ff6304b0d12ed9e68b44da4": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Tesla Anthropic Deal Follows Data Dispute",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcG9BNHdIUVd0aTlsaWNvVWhhQXRCNlg5WTc3VU1QTFdjRU5jRjJRV0hzRVdFbzBxVzRTRVZFd3ZzQXp3TFdvTERubnV3OTRkUlRYZFVheS0ydV9hZ1hqMGI0Zm9XSEtVMFNDWElqdHdyTlVoU0xiMVJvWQ?oc=5"
+  },
   "58a903381d7738227b470417ee92b6262b881eb8d4440ed5f5a9e5d6bec89daf": {
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
     "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
     "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo"
+  },
+  "5be20d1f760a04f11003357591f8552fbf6ac65638f25ad6eab43173f3f58502": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits"
   },
   "5e983ce21c6d0b6c4b8f1c875521a17aecd0a8d292f99a10ec6f460fa076c113": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -74,6 +109,11 @@
     "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
     "url": "https://latent.space/p/ai-media-2026"
   },
+  "6c6b4e45485d880482066d27f0c61c5e442c4d3dae0aa14c61499705764d6bea": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure"
+  },
   "71262d17d32824b22706ae1ce144dceb6f8cd7f9c4d0e07cb18efc044f20ee7a": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Anthropic Faces Backlash Over Engineer's Claim That AI Should Be Allowed to Kill",
@@ -83,6 +123,11 @@
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
     "title": "Jarvis",
     "url": "https://simonwillison.net/2026/Dec/30/jarvis"
+  },
+  "791a2bc4352f16b1c442c3477f1d6ed45444b0778cd1e2d3d75f916882f529ca": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Anthropic CEO says hack prevented, days after Google code stolen",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNi1oLXFiVHZHNEREWjQzajViWkFCSksxZmhuZ0s5MXcyUE5oQkhWaHViZ1JDbTJxVGVLZUZaMzRXV1BmM2ltdy1NVWUySk1BdEl6U3ZsaDZkNlNIeUdPSzNSdlpnNmNSQ19pbV9DWWRLYVBWUWVkOXR6THNVZnFqQUR0ekhwQXA5QzJJMzF6LWV2ckRrdzloU2FMSUp5LUZZaldlOWcxbGVpZUE?oc=5"
   },
   "7d8995f5808e4cfb19c2236de4d5e0f9d3d1e26e783d6c0e76614d319cb23d32": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -129,20 +174,65 @@
     "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
     "url": "https://www.qbitai.com/2026/12/519945.html"
   },
+  "8e48c4945fe04890d38be9024fc5ab2981a6d0ae052318563638af4583c0b0f5": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+    "url": "https://www.qbitai.com/2026/12/520106.html"
+  },
+  "9044fbf2c64e0fc4e9ff4fea2c15346453ad62e598ce810c43c02043d64ac713": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds"
+  },
   "9113669c01a404bc391edff67f644cd388b62b2ed49bbea8df8eefbf6dbadcc4": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Big Startup IPOs in 2026: SpaceX, Anthropic Lead Record-Breaking Listings",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYzhtZHljRlotUG40aXNUVFVyb1BfalFCUTBuaGRvcTFubGlFeDlMOEJhWUIwWjVfMVZsZmxIVzZuNFJBcEkwM3hIblQxaGJJa0h1dTVWTHZ3eERZOWJ1MEx6UEVNVzd0LTZ1anpYRjdZcnlsclJiY280N2ptUElwNGFwd3NSNFBwUjRCVUFLdVZJY2dJM3FvQ2Vvalk3SFZ1VHFwU19oTnBsZnR1SFNuLW1pdmg4d0p3SGJ6QzR6NzdyVlVTaWl3?oc=5"
+  },
+  "9441f26591e7598f650c25ba2f2f2e4dbf5dc550cef4ce92eb077da118cb5ffb": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+    "url": "https://www.qbitai.com/2026/12/520277.html"
   },
   "94a46dfb403a9277a3d8f43e014b163bdd001de3bb4ab1308845431d28904017": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Anthropic Research Restrictions Draw Scientist's Ire",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHZXZDJMaDRIOWF6aXF0RDh1YnQ1Qlpva05GLWk2ZXFIenQ2bG52LTJvbGJqLTVobE5fQ3QtbW8tMm1DRUpjME42bDI0NDdNZ3l5a19IelNLMTRFaWxEc1VUWUZQVGVOWmFvWlktNklqenBTeF9yNXdsYmNiVDNocXp2ckc2X0Vq?oc=5"
   },
+  "994c9e783929e35758adef4333e687c828a8cfdbaa79784e774a0ca4cb019346": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "url": "https://www.qbitai.com/2026/12/520127.html"
+  },
+  "a07c4fc7e4c1ab8f508bce56bd92f87511fc2edb4efa6a6986ab8e69bc0ed4fd": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "url": "https://www.qbitai.com/2026/12/520099.html"
+  },
   "a10997c4b8c080dded4101d793f1dc2567ceb51572e2c73dbbdfc69304953115": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
     "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science"
+  },
+  "a16a3ecf512c83e2b9395a7262c8ff037d769a30bd66e9bf323e1675da2fac2b": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment"
+  },
+  "a247e8cd322fa42a6bb0baa8d5103618e71bc5a80d339fc25f2f6da56b9444f2": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "After Google Gemini breach, Anthropic reports attempted cyberattacks",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmVOa0N4QVdkaVRFUE8xU2JGZlNNeDc0T3VSR3lfREsxZ3FtMm5QQW95bUVNbWpTcVRhT0FWNXI2dlBNZzFrNmhEQzI1cUJWZVV3dXkwWWtlOXZXbmRQVTBXd0MxUHZwYUp2NmtfRUg0MmlENXk0X2JYa09WOXlHUzdULVZWNUFBZk1NWFJjU3Vjc2RFRlhvRGNaLXVaRWlGeWhOclVFV0ZNVzlWNWtOQ3dYRzlkY3JIalRwaEkyakFSbUNqdEdkZEEzNE5INGZvbHNTeW1PaWJpUdIB3wFBVV95cUxPNlRHWXlwTVBhYXJQdVowRFcySVFTeW5LVzBjQ0QyVEJvYnE1clp5c1lHUTQ4eUZzOGphOGVVbVFYVDBRYjM3Ui1vNEJlZ0dueTgyRGh6d1R2dnNRMExOZU9EMmFwZ3dma0hhQm5sY2dBcEh1RFZ5Si1UOHJWWkZMRG5ZeWNZNWktUFpMVW94VkRrVC1lRVlZa3M2WEg3Z1J5c1ZibWRzTFQ0TS1ILUJCdHl0b1dWbFY5WTAyTFFtSmowaHMwYkd2NzBOYTBQa0dBejh1R2c4dXh4M3VVOVVJ?oc=5"
+  },
+  "a9672faeed382c7ebf793122b10ba523b1fe176cf5320dd45f2accc3800e37c5": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Quoting Helen Toner",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner"
+  },
+  "aaaac809452ac3565f86a277b5de82ce256ee3eedd239c4cec453577204715ee": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+    "url": "https://www.qbitai.com/2026/12/520116.html"
   },
   "add296f6a2ea8b11667e4e1b68764dca731943dc6ddd069eafe10ff862b7629d": {
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
@@ -169,6 +259,31 @@
     "title": "Hacker steals code from two of Google's Gemini AI models",
     "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models"
   },
+  "cdf75bc93f86ee7745d2017371b29f55c3aca68d1f20f757b4c06dc98a286c77": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too"
+  },
+  "cea479ee3563e80dfa526c60d5214878550ae4e8b4f5c35d1deedd1e400b2397": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "After Google, Anthropic Also Detects Hacking Attempt; Cybersecurity Stocks Surge on AI Technology Theft Fears",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbVg5SmlZVmplSV84Sk5tZ2JpbHBUZVJobzhRaFp5TVQtaWpRZ2FrRC1rTi15SlJOVWoyQXBMYzhWX0NVVFBLeGJ3MXdEbmxuaDNuV2VCcUhNSmtFNlJRU1huWVBOcXpwVjRrMHQwdGlHeFl2UEE?oc=5"
+  },
+  "d6cff5ef57462a4c13935fb2987b4eee77e040d44a088c21f0a629461901176e": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "When AI agents call, South Korea says it's OK to hang up",
+    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up"
+  },
+  "dc54a4d66734c30f501b26fdd78a0dca173c5b34758e9434552e6ce1eda74378": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+    "url": "https://latent.space/p/ainews-gemini-4-breach"
+  },
+  "de285196809af76cce073254673b4391d0a8e0550c3286042c2d8d4cf7c1723c": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "url": "https://www.qbitai.com/2026/12/520243.html"
+  },
   "de9f28938fb62912c6c71a8b6e2eea619eba5504165e936b1a40219a3f127ef3": {
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
     "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
@@ -179,6 +294,11 @@
     "title": "Amazon's Health AI points out potential security flaws in its own code",
     "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code"
   },
+  "eab6e3da0f5cfbf0ce5861c1bbaae28557259194e9a515934393c732c3e640a5": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+    "url": "https://www.qbitai.com/2026/12/520260.html"
+  },
   "ebb8d22bd293c902bf88868134bedc0a7cfd74601689f8b5060ba470f276c004": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "SomebodyGPT – Humans Replace AI",
@@ -188,5 +308,10 @@
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
     "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
     "url": "https://latent.space/p/dailygram"
+  },
+  "f078334da6b9ca840660a5ccc94967e09239f51c4b263fae0e9f92af22086800": {
+    "first_seen": "2026-12-31T06:26:06.985079+00:00",
+    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review"
   }
 }
