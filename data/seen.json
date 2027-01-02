@@ -1,4 +1,9 @@
 {
+  "024794d8c844c887316db3796e403149a317054d21bfb0226e16d1ea49b452e0": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+    "url": "https://www.qbitai.com/2027/01/520603.html"
+  },
   "0420279ed952bbf0fb78b916e593f0e4f44aadefa9678624d82d93b2cced1ab4": {
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
     "title": "OpenAI Lags Behind Anthropic as Calls Grow to Replace CEO Sam Altman",
@@ -9,10 +14,25 @@
     "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers"
   },
+  "07536a4ba2b3275906b8fbaa7b18cc56f593fab41b48fb02b919b311ff1b0b71": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+    "url": "https://www.qbitai.com/2027/01/520632.html"
+  },
+  "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265"
+  },
   "0b720d2f9ba92270a0b878dafdc72ad6a0747b5ef62ffaa1a122d17849c0c785": {
     "first_seen": "2027-01-01T06:57:56.544322+00:00",
     "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
     "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
+  },
+  "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014"
   },
   "0e93454cb2159b50d474cf459310f1ced9f4a6e9c64279e91252932362c09d0b": {
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
@@ -43,6 +63,11 @@
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Mistral AI discloses breach, asks users to rotate credentials",
     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+  },
+  "27f6e951ae0755cd50791d75e13e11b5e01e85068676ab00845f5542c06298f2": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPazZxTHo2ZFNxekV2cWJkUlE0bjZuanhlY0FnU29SZUFDMm9ybnlMczhyLVR1QVJKZ291R19vUXpYQXE1V1FiX3dVdjBqNi04TUVNQUhnazNaenV4WWFQZk5EbkdSUGNwSTZjYm1NQ1JfUjN1empLTzcyMEwxXzVzUHYyaFlRcUp6Q21faHZkRlFhVzdvWFA0X3JGZFVFS1NYQUl6alg1VHljcmtxeVc0MXlOQjg4ckVIZVJtY2I3NnhqMF8zUGcxeHJwWV8zNU13RU9kNWNpWUY5U29HTkZTM19aT0xiZjF0NkZNTWJaZXhHdmFK0gH6AUFVX3lxTE5qY05yTFFTeExhd2ZGVXJzVWZnSldBQkJyMU9FaV8xclAyMmZRSC1NLUlCZ0Znc0VzWk9jQUlYRVZFU1JyVS1ka0tUZXBBamNsald2VUlhNGpUYUpodzVxa2JZeHlUSmc5ZFkzaFhEblV5dTVIN3hpMzRxMXpYSzNjeHI0X1BSaDEwa0czc0lyb0tfbkIwR09FdzVLcFFGcEltYkF1UTY4c3NlU2JPVTMwUWUxTWxOMUhZU0tOMU9rbkhpbEl1TkpaUXRkT2FHMEJSM2VxWEJrMGlFWjBkUURrMXZNME1PR3hxc1lVbWNWcUN5bmt1WUJDVUE?oc=5"
   },
   "29c37ee468876a3a8ced320866d9e7b39437cf519581c159571ca06839c625b2": {
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
@@ -94,10 +119,25 @@
     "title": "SpaceX used Anthropic AI to train Grok",
     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
   },
+  "496579af1b1e510c3cc50d7280d32d71055d58d3d36812abe0403668a798bef8": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+    "url": "https://www.qbitai.com/2027/01/520542.html"
+  },
   "4bede23b0ac7eb0c49207efb4b264664be661f099bca04a315f789a06427e031": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
     "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows"
+  },
+  "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21"
+  },
+  "5151635a699749decdaeae6acb5758dde8d3b2ba1109f26d85e5a91a9249970f": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5"
   },
   "517a4e2661a8ffee428159d2e4d39faf09091255826bc5f267e94f60b8a7ebec": {
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
@@ -144,10 +184,25 @@
     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
     "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
   },
+  "694ee06eb11fe9f019a00d4cb7f69b643c1dfb54970e7058916145b5cdb4d4d6": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "把AI训疯的研究，顶会ICLR给全满分",
+    "url": "https://www.qbitai.com/2027/01/520618.html"
+  },
+  "6a9f526f241ac4cc4be959dfaffce51644392d05ddb8b37e41795ec79855ea96": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+    "url": "https://www.qbitai.com/2027/01/520456.html"
+  },
   "6c6b4e45485d880482066d27f0c61c5e442c4d3dae0aa14c61499705764d6bea": {
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
     "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
     "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure"
+  },
+  "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328"
   },
   "71262d17d32824b22706ae1ce144dceb6f8cd7f9c4d0e07cb18efc044f20ee7a": {
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
@@ -163,6 +218,16 @@
     "first_seen": "2026-12-30T06:33:43.154281+00:00",
     "title": "Jarvis",
     "url": "https://simonwillison.net/2026/Dec/30/jarvis"
+  },
+  "76827ba187889bec73b47d2bb6f1c6c7e8c138728ba8a165b3bd26a2fc5e75d0": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion"
+  },
+  "77c3dad30c88e4b978247603eb7834724ff66381acac810761b0737a212f9a3c": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "River: River-1 Base (river/river-1-base)",
+    "url": "https://openrouter.ai/river/river-1-base"
   },
   "791a2bc4352f16b1c442c3477f1d6ed45444b0778cd1e2d3d75f916882f529ca": {
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
@@ -199,6 +264,11 @@
     "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
     "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say"
   },
+  "8516902c45ff8a30b59f2de66a5086438046c59b471abe035c2f77d7a4cfe8fc": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "OpenAI也在偷偷回传用户隐私数据……",
+    "url": "https://www.qbitai.com/2027/01/520518.html"
+  },
   "857c710bc4f86f6d42c5da612de74bd180a468b89ea993b94226cef7312da346": {
     "first_seen": "2027-01-01T06:57:56.544322+00:00",
     "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid,' Replaceable With AI",
@@ -223,6 +293,11 @@
     "first_seen": "2026-12-29T07:11:26.348843+00:00",
     "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
     "url": "https://www.qbitai.com/2026/12/519945.html"
+  },
+  "8c79d87c538478912c7255e88aee51dc938570e01211245f2f6b272dc61af9d7": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Data Left AI Apps Beyond What Users Agreed To. Anthropic and OpenAI Are Deleting It",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56aTAySlo1UTZiTDRHcmFEMmZHTnZYdGhOc3lYQWdOUk53dW96NDQ1RUhmRU1kR1RzUnR6dE9xUlFlcjB3YVFCb1lQQ3Y5UVFDNFE4?oc=5"
   },
   "8e48c4945fe04890d38be9024fc5ab2981a6d0ae052318563638af4583c0b0f5": {
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
@@ -264,6 +339,11 @@
     "title": "Elon Musk blasts NYT report on SpaceX-Anthropic dispute",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNGJLSnh2eEpDSmZBOWl2TGJrdjV2b2ViQkx3S3NoYUdKV29JUkJfdk5yUzNxTjdxSUpTNUVORlluVVE4NVhjUGVFcnJHdkV5LVpEZDRYcW55Q2tNQjljU0RUVWQ1cENrX2RaN0NZUTVlN0RCaXFnY3FJbkZDNWdyVGpqNWVtMkg0aF9JdkpzZldkMjRFU1ZuQWVJOG9obHJxVnluUEZrWndtRDNBLVktNEc5SWZMXzdjck9vakY1VG5rNGRvc2FkV09OSEVTdFhVc2JkeVFaTE1BRHJQaG0zeDg3aHVGMWRfWEZ4UFNDOGpZZ2oxSG9zc2E3LS0?oc=5"
   },
+  "9f820c21494a961e1c1a998e5da0148b844938fc8a2c1199384b59f163249c2e": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Crusader Kings III and AI Use",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809"
+  },
   "9fcbba849a53804e10d7cdbe7f4e53f2632171e50036e822a85f65f9ea3b1489": {
     "first_seen": "2027-01-01T06:57:56.544322+00:00",
     "title": "Claude made a biology problem more complicated than it needed to be, critics say",
@@ -298,6 +378,11 @@
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
     "url": "https://www.qbitai.com/2026/12/520116.html"
+  },
+  "aafb8bd68d2a675eb3edf592f137fc343c134558f629d40584bd3742f803c375": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms"
   },
   "acc028d93b2df848939acef09b78d1e4fa02ffe178ec7fcad9f184b7f829cf28": {
     "first_seen": "2027-01-01T06:57:56.544322+00:00",
@@ -349,6 +434,16 @@
     "title": "Justin Sun recalls missing chance to acquire FTX’s 13% Anthropic stake",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVdLY01xelB2NnNPa3UtWDFFYWxOMDZTY0dla1BHZXYxdWNzMGhuNEVxdFQxcmhkeGdSR3ZPbVRReXVfdTZEaFdnZ1hSaTBsNEpGNVVjZ005aTBCb0xEakdVcWZ6bkczTVVqejAybGtlQ2dkcDVQdkV0YllUNDlVZg?oc=5"
   },
+  "c820d6b36cdbaa9d18761fb7bc4b2c215eb712c152964d9b8a62f1102262413b": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Anthropic apologises for Claude privacy lapses, to audit third-party vendors and data collection practices",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDhfMHJSa2tES0tYVnk3YUUxZThOZWNXbHVCRjRwU21GNTE0bm1wQkZMTC1CM3VVZXdHUEpyamhoN2l4M2h6aFI0cnV4Tm9SSWZWS1BVWjI1LVdTQTlLOFFPTS1CR1p1dEx4U2JnVVNiTEZzUkc1Vng3VXhJc0Z5NjM4VFdHN1B4bjBEakZJMjRENk9WeExKME1JeTJiVUpCWWtBTzhGb09nb21Qd1psRV9xaGNKSHJpU1c0SjZ5MGkyallfWWNhVWozUTE0dEhHMjFQYjh4RE52R0xRQWhCZnBoUTZnZkXSAfQBQVVfeXFMUHZCM2ZGd1ZQTDJYQVlCNWZ4dGthYzRFbVJKdHBMVzktcnZJeXVtMzF1SkcxdlFoMHJTZDc2UlpPTGczSndUMkx1WGRYMXN0UnBKTVNKNHpYMlBrY1NPMGppRDFwb1hvbThqUnVNNjA5Q082U1ZUOXBSbjVkcjFabERoN2ZoWVVXM3NrZFltNFlvWkV5b01yWlF5aTQ0M2N2aVVVX0NaM0U5UXZRTTk4SEJhQzktdkI2Q1FpOGJTak43cExmRk9QdHUxbkhnUEw2NjkyX1lHZDVoczh5Yk9IZkctelJ5MWEyN2hoa0tMV1hTYUc5Sw?oc=5"
+  },
+  "c8e823c709068270935a200b38f4e637ece17bc98176eefb14848b23caa88241": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+    "url": "https://www.qbitai.com/2027/01/520502.html"
+  },
   "ccb60c9ab3e0f93feb42760269deee8a2b5a7cdf08e988ed3bcc8cc066b9dc28": {
     "first_seen": "2027-01-01T06:57:56.544322+00:00",
     "title": "Anthropic head of engineering apologises, admits that Anthropic Claude has been sending users' chats to a",
@@ -363,6 +458,11 @@
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
     "title": "After Google, Anthropic Also Detects Hacking Attempt; Cybersecurity Stocks Surge on AI Technology Theft Fears",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbVg5SmlZVmplSV84Sk5tZ2JpbHBUZVJobzhRaFp5TVQtaWpRZ2FrRC1rTi15SlJOVWoyQXBMYzhWX0NVVFBLeGJ3MXdEbmxuaDNuV2VCcUhNSmtFNlJRU1huWVBOcXpwVjRrMHQwdGlHeFl2UEE?oc=5"
+  },
+  "d2200db6d14ad4861b29a27c61345edfd10d0e8287daad7ab88fb090f020b6da": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "Hidden telemetry code, ‘unintentional’ data sharing: Why Anthropic has a privacy problem",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVGxBbUIzTktVYkdMUUhzYmVmTGdObXptOFhEaEtVNk4yUUFzVnlibnA3ajNiOW5HMjFXSFhrX01kLTVjOERmZU1SLWx3MzFCajlWbHhsZUU0SFJMdjhGdFJCdzNWdnVUOUxPc1NEZWdJNFF3Ymhkam96bWVxdVNtYXdrSFE5NG8yZkc4UHhJZTRZTGJPSnVsUG1oSFFKdWxuRDZTcVlUaDc1YjlKRVlKTUVNSm95b1ktbUhmQkg4bWsya2pORjVBdm5UakVhSXdzMGxkVHptcEFhRmtvQXfSAeQBQVVfeXFMTURFdWxHM2pLVElZczlmaUV4NkZZdUhqS1o0NVNEaTVqUW9IUjNPOUMzUDNMUjllWVp4TVdJYnlyWERXZ1V0SXJ5cGU4Yjh4T1hPQVJJV05kTC15LWdwMVdKaWZvQXBVWW1RbEdOZzFSWGRpMVBuTWp5MFdVMjQxcFlBYVhRWF95ejA2dENWNndXemlEV1RkOS1mMVFPeEU1OVNCWTBsdjJ3bDVJNkRGVVBoZ0xjUS1wVGM1by0tTG9mZWRqM182YzlmQ081SU90SVlidVZkN1l1WmIwTnZpazhnYXVv?oc=5"
   },
   "d6cff5ef57462a4c13935fb2987b4eee77e040d44a088c21f0a629461901176e": {
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
@@ -433,5 +533,10 @@
     "first_seen": "2026-12-31T06:26:06.985079+00:00",
     "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
     "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review"
+  },
+  "fe48a92235af02057ba66b57617d39cb97a06c00fb9b17271fb32827ef46c4b5": {
+    "first_seen": "2027-01-02T06:22:50.229846+00:00",
+    "title": "SpaceX Accused of Training Grok on Claude Outputs as Musk Pushes Back",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMzVLTk1CVnJaZnQtLVl2aEI0dkU1SWVJUDM0cVRRRHJuTDVaMzJqVE0xZnJFdTMwSXZReFZGQnVIMUVPX2dxRUVrY0swSGdKTmpJ?oc=5"
   }
 }
